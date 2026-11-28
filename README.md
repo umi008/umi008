@@ -4,6 +4,10 @@ AI engineer in Mexico. I take LLM products from prototype to production.
 
 [umi008.dev](https://umi008.dev) · [LinkedIn](https://www.linkedin.com/in/umillan) · [Email](mailto:ulises.millanguerrero@gmail.com)
 
+**[Steal my setup!](https://github.com/umi008/dev-agent-setup)**
+
+**[Tipz n' trickz](https://github.com/umi008/vibe-coding-antidote)**
+
 ## Work
 
 ML Engineer at Beecker since June 2025. The code is theirs, so no links.
@@ -13,16 +17,7 @@ ML Engineer at Beecker since June 2025. The code is theirs, so no links.
 
 ## Research
 
-[Speculative decoding on a 16 GB consumer GPU](https://huggingface.co/spaces/reyden009/speculative-decoding-paper) (2026), RTX 4060 Ti, Q4:
-
-```text
-Gemma 4 12B  MTP head      ███████████████████████▉  2.39x
-Qwen3-8B     DSpark        ████████████████▍         1.64x
-Qwen3-8B     EAGLE-3       █████████████▉            1.39x
-Qwen3-8B     DFlash        ██████▎                   0.63x
-                           └─────────┼─────────┼────
-                           0         1x        2x
-```
+[Speculative decoding on a 16 GB consumer GPU](https://huggingface.co/spaces/reyden009/speculative-decoding-paper) (2026), RTX 4060 Ti, Q4. Best result: Gemma 4 12B with MTP head, 2.39x
 
 Also: GAN face detection, >98%, [Springer 2025](https://doi.org/10.1007/978-3-031-97910-1_4). Glaucoma detection, 84% → 90%, Universidade da Coruña.
 
